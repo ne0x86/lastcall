@@ -4,7 +4,7 @@
 # has no volume: its steps get the key as a read-only file in /ctx.
 FROM node:22-bookworm-slim AS node
 FROM zricethezav/gitleaks:v8.30.1 AS gitleaks
-FROM ghcr.io/google/osv-scanner:v2.7.0 AS osv
+FROM ghcr.io/google/osv-scanner:v2.7.1 AS osv
 FROM hadolint/hadolint:v2.15.1 AS hadolint
 
 FROM python:3.12-slim-bookworm
